@@ -15,7 +15,7 @@ function openLetter(l){const k=arabic?'ar':'en',t=l[k];POST.now=l;POST.at=perfor
  const a=e.querySelector('article'),p=a.querySelectorAll('p');a.querySelector('h3').textContent=t[0];p[0].textContent=t[1];p[1].textContent=t[2];a.querySelector('.sign').textContent=letterName(l)+' ♥';p[2].textContent=(arabic?'ملحوظة: ':'P.S. ')+l[k+'ps'];Sound.good()}
 function closeLetter(){const t=POST.then;POST.now=POST.then=null;$('letter').hidden=true;$('letter').innerHTML='';Sound.whoosh();if(POST.box)return mailbox();t?.()}
 function mailbox(){POST.box=true;const m=$('mail');m.hidden=false;m.dir=arabic?'rtl':'ltr';$('mails').innerHTML=ME.letters.map(l=>{const s=my.mail[l.id];return s?`<button data-l="${l.id}" class="${s===1?'new':''}" style="--c:${l.col}"><span class="seal">${faceOf(l)}</span><b>${letterName(l)}</b></button>`:`<i><b>?</b></i>`}).join('')}
-function mailClose(){POST.box=false;$('mail').hidden=true;mailButton()}
+function mailClose(){POST.box=false;$('mail').hidden=true;mailButton();railAt(G.state)}
 // the note on the title screen: a new one each time he comes back to it
 function noteShow(next){if(next){my.note=(my.note+1)%ME.notes.length;keep()}const n=ME.notes[my.note%ME.notes.length],e=$('note');e.dir=arabic?'rtl':'ltr';e.innerHTML=`${faceOf({face:n[0]})}<p lang="${arabic?'ar':'en'}"></p>`;e.lastChild.textContent=n[arabic?2:1];e.hidden=!G.ready||!my.mail.start}
 // ---------- when letters come ----------
@@ -25,7 +25,7 @@ function mailJourney(){const l=[3,2,1].filter(n=>my.j.n>n&&!my.mail['d'+n]);l.sl
 function mailLost(){if(G.mode==='match'&&!my.mail.lost)deliver('lost')}   // after the high five with the other captain
 function makeLetters(){
 $('letter').onclick=e=>{e.stopPropagation();if(!POST.now||performance.now()-POST.at<450)return;if($('letter').className==='shut')openLetter(POST.now);else if(e.target.closest('.okay'))closeLetter()};
-$('mailgo').onclick=()=>{if(G.state==='title'){Sound.good();mailbox()}};$('mailback').onclick=mailClose;
+$('mailback').onclick=mailClose;
 $('mails').onclick=e=>{const b=e.target.closest('[data-l]');if(b){$('mail').hidden=true;openLetter(letterOf(b.dataset.l))}};}
 addEventListener('keydown',e=>{const open=!$('letter').hidden,box=!$('mail').hidden;if(!open&&!box)return;e.stopImmediatePropagation();if(e.repeat)return;if(e.code==='Escape'&&!open)return mailClose();if(open&&['Enter','Space'].includes(e.code)){e.preventDefault();if(performance.now()-POST.at>450)$('letter').className==='shut'?openLetter(POST.now):closeLetter()}},true);
 repaint.push(()=>{if(G.ready)noteShow()});

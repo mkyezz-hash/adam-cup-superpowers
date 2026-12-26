@@ -6,10 +6,10 @@ const cxEsc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;
 const CXFACE={Adam:'adam',Layla:'layla',Younis:'younis',Dad:'dad',Mum:'mum',Nico:'nico',Santiago:'santiago',Ahmed:'ahmed','Tiny Adam':'adam'};
 const RIB='<svg viewBox="0 0 60 80"><path d="M10 6h40v66L30 54 10 72z"/></svg>';
 async function cxLoad(){const get=f=>fetch(cxFile(f)).then(r=>{if(!r.ok)throw f;return r.json()});if(!CX.art)[CX.en,CX.ar,CX.art]=await Promise.all(['en.json','ar.json','art.json'].map(get));try{await Promise.all([document.fonts.load('700 20px "Baloo 2"'),document.fonts.load('700 20px "Baloo Bhaijaan 2"','ا')])}catch(e){}}
-async function comics(){const b=$('comgo');if(b.classList.contains('dim'))return;b.classList.add('dim');try{await cxLoad()}catch(e){Sound.bad();return}finally{b.classList.remove('dim')}if(G.state!=='title')return;screens('comics');pops();go('comics');document.body.classList.add('reading');CX.book=null;cxDraw()}
+async function comics(){const b=$('comgo');if(b.classList.contains('dim'))return;const at=G.state;b.classList.add('dim');try{await cxLoad()}catch(e){Sound.bad();return}finally{b.classList.remove('dim')}if(G.state!==at||!MENUS.includes(at))return;screens('comics');pops();go('comics');document.body.classList.add('reading');CX.book=null;cxDraw()}
 function cxLeave(){document.body.classList.remove('reading');CX.book=CX.zoom=null;home()}
 MORE.comics=function(){look(v3(0,1,5),v3(0,1,1),44,99)};
-function cxDraw(){const c=$('comics');c.dir=arabic?'rtl':'ltr';c.lang=arabic?'ar-EG':'en';if(!cx.chosen)c.innerHTML=`<div id="cpick"><button data-ed="en" lang="en">ENGLISH</button><button data-ed="ar" lang="ar-EG">عربي</button></div><button class="cround cx" data-do="out" aria-label="✕">✕</button>`;else if(CX.book===null)cxShelf(c);else cxReader(c)}
+function cxDraw(){const c=$('comics');c.dir=arabic?'rtl':'ltr';c.lang=arabic?'ar-EG':'en';if(!cx.chosen)c.innerHTML=`<div id="cpick"><button data-ed="en" lang="en">ENGLISH</button><button data-ed="ar" lang="ar-EG">عربي</button></div><button class="cround cx" data-do="out" aria-label="✕">✕</button>`;else if(CX.book===null)cxShelf(c);else cxReader(c);railAt('comics')}
 
 // ---------- the bookshelf ----------
 function cxShelf(c){const L=cxBooks(),last=L.find(b=>b.id===cx.last&&!(cx.done.includes(b.id)&&!cx.at[b.id])),n=L.filter(b=>cx.done.includes(b.id)).length;
@@ -49,6 +49,6 @@ function cxSmall(){CX.zoom=null;$('czoom')?.remove()}
 function makeComics(){$('comics').onclick=e=>{if(G.state!=='comics')return;const t=e.target.closest('button,figure');if(!t)return;const d=t.dataset;Sound.start();
  if(d.ed){cx.chosen=true;cxKeep();setLang(d.ed==='ar');Sound.good();cxDraw()}else if(d.book)cxOpen(d.book);else if(d.page)cxGo(+d.page);else if(d.k&&!CX.zoom){Sound.pick(5);cxZoom(+d.p,+d.k)}
  else({out:cxLeave,shelf(){CX.book=CX.zoom=null;cxDraw()},lang(){setLang(!arabic);Sound.good();cxDraw()},mark:cxMark,next:cxNext,prev(){Sound.whoosh();cxGo(CX.at-cxWide())},small:cxSmall,znext(){cxStep(1)},zprev(){cxStep(-1)}})[d.do]?.()};
-$('comgo').onclick=()=>G.state==='title'&&comics();
+
 addEventListener('resize',()=>{if(G.state==='comics'&&CX.book)cxGo(CX.zoom?CX.zoom[0]:CX.at,false)});
 addEventListener('keydown',e=>{if(G.state!=='comics'||!CX.book)return;const f={ArrowRight:1,ArrowLeft:-1}[e.key]*(arabic?-1:1);if(f)CX.zoom?cxStep(f):f>0?cxNext():cxGo(CX.at-cxWide());else if(e.key==='Escape')CX.zoom?cxSmall():(CX.book=null,cxDraw())});}

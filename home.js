@@ -100,6 +100,6 @@ SHOW.family=['DAD POWER','mash',0xa35a10];Sound.SONGS.family={...Sound.SONGS.red
 function dressFamily(Q){if(Q.home)return;Q.home=1;const f=ME.family;const tag=(a,n,h)=>{a.o.add(sign(n,.2,2.35));a.o.scale.setScalar(h||1)};tag(Q.foes[0].a,f.uncle.name,f.uncle.tall);tag(Q.foes[1].a,F_.santiago.name);tag(Q.foes[2].a,F_.younis.name);tag(Q.captain,f.dad.name,f.dad.tall);tag(Q.keeper,F_.layla.name);extras(Q.keeper,F_.layla,G.models.short)}
 
 // ---------- hooks from the rest of the game ----------
-function makeHome(hero){makeKin();makePie();makeKnit(hero);makeStory();$('badgego').onclick=badges;$('bback').onclick=map;$('famgo').onclick=()=>{if(G.state==='map'){G.cup=0;play('match','family')}};$('lnext').onclick=()=>{page=1-page;Sound.whoosh();lockerDraw()}}
+function makeHome(hero){makeKin();makePie();makeKnit(hero);makeStory();$('bback').onclick=map;$('famgo').onclick=()=>{if(G.state==='map'){G.cup=0;play('match','family')}};$('lnext').onclick=()=>{page=1-page;Sound.whoosh();lockerDraw()}}
 function homeSetup(){questSetup();if(G.mode!=='duo')wearKit();kin.g.visible=pie.visible=false;G.ate=0;G.party='';hush()}
 function homeTick(dt,rdt){questTick(dt);if(G.state!=='goal')pie.visible=false;kin.g.visible=G.state==='goal'&&G.party==='family'&&G.sub>0||G.state==='result'&&G.won_&&G.mode==='match'||G.state==='champion';if(G.state==='result'&&kin.g.visible)showKin(.9,2.75,-6.5,-.05,1);if(G.state==='champion')showKin(.75,1.7,-9,-.05,1);kinTick(rdt);if(!['goal','saved','lost','liveend'].includes(G.state)&&!G.greet&&!$('say').hidden)hush()}

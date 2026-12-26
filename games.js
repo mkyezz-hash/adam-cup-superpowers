@@ -217,7 +217,7 @@ GAMES_.free={
   if(M.combo>=10)world.hype.value=Math.max(world.hype.value,.8);const up=Math.max(0,ball.position.y-2)*.5;look(v3(Math.sin(G.real*.35)*.5,1.35,FZ-5.0-up),v3(0,(innerHeight<500?.82:1.05)+up*.55,FZ),44,4)},
  over(){miniMark.forEach(m=>m.visible=false);adam.pos.set(0,0,FZ)},
  party(){ball.position.set(-.55,.18,FZ+.5);[['santiago',1.2,-.4],['layla',2.1,-.9]].forEach(([id,x,z])=>{const a=miniActor(id);a.pos.set(x,0,FZ+z);a.yaw=-.15;a.set('cheer');a.face('joy');MG.now.push(a)})}};
-function makeGames(){$('gamego').onclick=()=>G.state==='title'&&games();$('gback').onclick=()=>home();$('mquit').onclick=miniQuit;$('cards').onclick=e=>{const b=e.target.closest('[data-mini]');if(b&&G.state==='games')miniPlay(b.dataset.mini)};
+function makeGames(){$('gback').onclick=()=>home();$('cards').onclick=e=>{const b=e.target.closest('[data-mini]');if(b&&G.state==='games')miniPlay(b.dataset.mini)};
 $('mini').onpointerdown=e=>{if(!MG||e.target.closest('#mquit'))return;const b=e.target.closest('[data-k]');if(b){b.classList.add('down');setTimeout(()=>b.classList.remove('down'),140);return GAMES_[MG.id].key(b.dataset.k)}capture($('mini'),e);Object.assign(mev,{id:e.pointerId,x:e.clientX,y:e.clientY,used:0});GAMES_[MG.id].down?.(e.clientX,e.clientY)};
 $('mini').onpointermove=e=>{if(MG&&e.pointerId===mev.id)GAMES_[MG.id].move?.(e.clientX-mev.x,e.clientY-mev.y)};
 $('mini').onpointerup=$('mini').onpointercancel=e=>{if(e.pointerId===mev.id){mev.id=null;if(MG)GAMES_[MG.id].up?.()}};

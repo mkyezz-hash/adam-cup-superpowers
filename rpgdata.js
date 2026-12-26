@@ -37,12 +37,12 @@ RPG.REALM={lightning:{n:'LIGHTNING REALM',time:10,speed:1.14,skill:.22,step:'THU
  fire:{n:'FIRE REALM',time:9,speed:1.10,skill:.18,step:'FLAME DASH',shot:'meteor',tint:0xff5a10,glow:0xffc23a,film:'comet',tip:'BUMPS RIVALS AWAY. HEAVIEST SHOT.'},
  ice:{n:'ICE REALM',time:11,speed:1.04,skill:.20,step:'FROZEN FOCUS',shot:'arctic',tint:0x35b8f0,glow:0xd6f6ff,film:'flash',slow:.70,tip:'RIVALS SLIP AND SLOW DOWN.'},
  shadow:{n:'SHADOW REALM',time:10,speed:1.10,skill:.24,step:'PHANTOM DRIBBLE',shot:'ghost',tint:0x7a2be0,glow:0xd9a8ff,film:'lift',tip:'THEY CHASE YOUR SHADOW.'},
- magnet:{n:'MAGNET REALM',time:10,speed:1.05,skill:.16,step:'GRAVITY CONTROL',shot:'orbit',tint:0xe0283c,glow:0xffb0b8,film:'comet',pull:8,tip:'PULLS THE BALL TO YOU.'},
+ magnet:{n:'MAGNET REALM',time:10,speed:1.05,skill:.16,step:'GRAVITY CONTROL',shot:'orbit',tint:0xe0283c,glow:0xffb0b8,film:'magnet',pull:8,tip:'PULLS THE BALL TO YOU.'},
  robot:{n:'ROBOT REALM',time:12,speed:1.06,skill:.40,step:'PERFECT VISION',shot:'precision',tint:0x0fb8a8,glow:0x7dfbe4,film:'dragon',tip:'TRICKS ALWAYS FIT. EXACT SHOT.'},
- golden:{n:'GOLDEN CAPTAIN',time:12,speed:1.10,skill:.20,step:'TEAM SYNC',shot:'ultimate',tint:0xf0a010,glow:0xfff0a8,film:'comet',team:1.22,tip:'YOUR FRIEND GETS THE POWER TOO!'}};
+ golden:{n:'GOLDEN CAPTAIN',time:12,speed:1.10,skill:.20,step:'TEAM SYNC',shot:'ultimate',tint:0xf0a010,glow:0xfff0a8,film:'golden',team:1.22,tip:'YOUR FRIEND GETS THE POWER TOO!'}};
 RPG.REALMS=Object.keys(RPG.REALM);RPG.NEED={lightning:0,fire:1,ice:2,shadow:3,magnet:4,robot:5,golden:7};
 // Energy: a new kind of good play is worth the most; the same thing again is worth half, then a quarter.
-RPG.GAIN={beat:15,onetwo:17,pass:6,tackle:14,slide:14,intercept:15,shoulder:12,block:13,air:14,line:20,shot:9,aerial:16,goal:22,rebound:10,duel:8,clear:6};
+RPG.GAIN={triangle:18,beat:15,onetwo:17,pass:6,tackle:14,slide:14,intercept:15,shoulder:12,block:13,air:14,line:20,shot:9,aerial:16,goal:22,rebound:10,duel:8,clear:6};
 // Layla's notebook. One short line at a time, only when the ball is dead or something important is new.
 RPG.LAYLA={
  wall:['THE WALL WILL NOT BE PUSHED. GO AROUND HIM!'],hunter:['THE HUNTER BITES EARLY. SPIN AWAY!'],rocket:['THE ROCKET CANNOT BRAKE. STOP AND LET HIM FLY BY!'],phantom:['THE PHANTOM STEALS PASSES. DRIBBLE PAST HIM!'],strategist:['THE STRATEGIST WRITES EVERYTHING DOWN. NEVER REPEAT!'],mirror:['THE MIRROR COPIES YOUR LAST TRICK. CHANGE IT!'],
