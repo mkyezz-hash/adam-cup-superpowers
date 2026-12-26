@@ -45,5 +45,8 @@ $('skip').onclick=e=>{e.stopPropagation();closeFilm()};$('filmgo').onclick=()=>o
 addEventListener('keydown',e=>{if(opening.hidden)return;e.stopImmediatePropagation();if(opening.classList.contains('wait')&&e.code!=='Escape')opening.click();else closeFilm()},true);
 document.addEventListener('visibilitychange',()=>{if(opening.hidden||film.ended||melt)return;if(document.hidden)film.pause();else if(!opening.classList.contains('wait'))film.play().catch(()=>opening.className='wait')});
 if(!G.seen.film&&!Q.has('nofilm'))openFilm();
-// Offline: once everything is saved on the iPad, a small note says so.
-try{if('serviceWorker' in navigator&&(location.protocol==='https:'||Q.has('sw')))navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{const c=new MessageChannel();c.port1.onmessage=e=>{$('offline').hidden=!e.data};r.active.postMessage('verify',[c.port2])}).catch(()=>{})}catch{}
+// Offline: once everything is saved on the iPad, a small note says so. If saving is cut short, it starts again and carries on with the files still missing.
+try{if('serviceWorker' in navigator&&(location.protocol==='https:'||Q.has('sw'))){let again=0;const watched=new WeakSet(),
+ watch=r=>{const w=r.installing;if(!w||watched.has(w))return;watched.add(w);let ok=false;w.addEventListener('statechange',()=>{if(w.state==='installed')ok=true;else if(w.state==='redundant'&&!ok&&again++<15)setTimeout(()=>save_().catch(()=>{}),2500)})},
+ save_=async()=>{const r=await navigator.serviceWorker.register('sw.js');r.addEventListener('updatefound',()=>watch(r));watch(r);if(again)r.update().catch(()=>{})};
+ save_().catch(()=>{});navigator.serviceWorker.ready.then(r=>{const c=new MessageChannel();c.port1.onmessage=e=>{$('offline').hidden=!e.data};r.active.postMessage('verify',[c.port2])}).catch(()=>{})}}catch{}
