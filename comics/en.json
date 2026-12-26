@@ -1,0 +1,1418 @@
+[
+  {
+    "id": "pocket-1",
+    "title": "The Ball That Ran Away",
+    "pages": [
+      {
+        "page": 1,
+        "panels": [
+          {
+            "action": "Adam sets the ball down under the stadium lights.",
+            "speaker": "Adam",
+            "text": "Last shot. Watch this!",
+            "art": "art/01/01-1.webp"
+          },
+          {
+            "action": "The ball rolls away from his boot.",
+            "speaker": "Adam",
+            "text": "Hey! Come back!",
+            "art": "art/01/01-2.webp"
+          },
+          {
+            "action": "Layla laughs over the rail.",
+            "speaker": "Layla",
+            "text": "Even the ball knows you never pass.",
+            "art": "art/01/01-3.webp"
+          }
+        ],
+        "image": "Opening.png"
+      },
+      {
+        "page": 2,
+        "panels": [
+          {
+            "action": "Adam catches it by the fence.",
+            "speaker": "Adam",
+            "text": "A ball can't run away. It hasn't got legs.",
+            "art": "art/01/02-1.webp"
+          },
+          {
+            "action": "He turns it over. Two tiny feet stick out.",
+            "speaker": "Adam",
+            "text": "I take that back.",
+            "art": "art/01/02-2.webp"
+          },
+          {
+            "action": "A toy tortoise pokes its head out from behind the ball.",
+            "speaker": "Layla",
+            "text": "Those are feet. And I think we've met their owner.",
+            "art": "art/01/02-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "panels": [
+          {
+            "action": "Younis scoops up a toy tortoise with wheels.",
+            "speaker": "Younis",
+            "text": "This is Turbo. He brings me my gloves.",
+            "art": "art/01/03-1.webp"
+          },
+          {
+            "action": "Turbo delivers a banana to Adam.",
+            "speaker": "Adam",
+            "text": "Is this your glove?",
+            "art": "art/01/03-2.webp"
+          },
+          {
+            "action": "Younis slips the banana into a keeper glove.",
+            "speaker": "Younis",
+            "text": "It is now.",
+            "art": "art/01/03-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "panels": [
+          {
+            "action": "Dad sets a little silver cup on a bench.",
+            "speaker": "Dad",
+            "text": "Three goals in three minutes. Win this for the clubhouse!",
+            "art": "art/01/04-1.webp"
+          },
+          {
+            "action": "Nico peers inside the cup.",
+            "speaker": "Nico",
+            "text": "Why does it smell like mint?",
+            "art": "art/01/04-2.webp"
+          },
+          {
+            "action": "Dad hides a teabag.",
+            "speaker": "Dad",
+            "text": "Your mum wants it back by six.",
+            "art": "art/01/04-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "panels": [
+          {
+            "action": "Santiago waves on the left. Two defenders block Adam.",
+            "speaker": "Santiago",
+            "text": "I'm free! Over here!",
+            "art": "art/01/05-1.webp"
+          },
+          {
+            "action": "Adam winds up. His imagination gives him a blazing crown.",
+            "speaker": "Adam",
+            "text": "I call this the Sun Rocket!",
+            "art": "art/01/05-2.webp"
+          },
+          {
+            "action": "The ball hits both defenders' shins and trickles back.",
+            "speaker": "Layla",
+            "text": "The sun has set.",
+            "art": "art/01/05-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "panels": [
+          {
+            "action": "Adam tries a spin. Nico waits by the far post.",
+            "speaker": "Nico",
+            "text": "Square it! Just a little tap!",
+            "art": "art/01/06-1.webp"
+          },
+          {
+            "action": "Adam spins twice more. The stadium turns into a washing machine.",
+            "speaker": "Adam",
+            "text": "Which one of you is the real Nico?",
+            "art": "art/01/06-2.webp"
+          },
+          {
+            "action": "He passes to a blue bin.",
+            "speaker": "Layla",
+            "text": "Excellent news for the bin. First touch of the season.",
+            "art": "art/01/06-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "panels": [
+          {
+            "action": "One minute left. Adam sits beside Turbo.",
+            "speaker": "Adam",
+            "text": "How do I get past two kids at once?",
+            "art": "art/01/07-1.webp"
+          },
+          {
+            "action": "Turbo bumps into a cone, turns and goes around it.",
+            "speaker": "Adam",
+            "text": "Easy for you. You've got four feet.",
+            "art": "art/01/07-2.webp"
+          },
+          {
+            "action": "Turbo bumps the ball sideways to Santiago. The defenders turn.",
+            "speaker": "Adam",
+            "text": "Hang on. Do that again.",
+            "art": "art/01/07-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "panels": [
+          {
+            "action": "Adam rolls the ball to Nico and sprints past the pair.",
+            "speaker": "Adam",
+            "text": "Back to me!",
+            "art": "art/01/08-1.webp"
+          },
+          {
+            "action": "Nico taps it through the gap. Adam scores.",
+            "speaker": "Santiago",
+            "text": "One! What do you call that move?",
+            "art": "art/01/08-2.webp"
+          },
+          {
+            "action": "Adam bows to Turbo.",
+            "speaker": "Adam",
+            "text": "The Very Fast Tortoise.",
+            "art": "art/01/08-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "panels": [
+          {
+            "action": "Santiago runs down the wing. Adam points ahead.",
+            "speaker": "Adam",
+            "text": "Into space!",
+            "art": "art/01/09-1.webp"
+          },
+          {
+            "action": "Santiago looks up at the sky in horror.",
+            "speaker": "Santiago",
+            "text": "I can't kick it that high!",
+            "art": "art/01/09-2.webp"
+          },
+          {
+            "action": "Adam points to the grass. Santiago plays it ahead and Nico scores.",
+            "speaker": "Nico",
+            "text": "Two! Still on Earth!",
+            "art": "art/01/09-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "panels": [
+          {
+            "action": "Ten seconds. Adam has a clear shot.",
+            "speaker": "Adam",
+            "text": "This one's mine!",
+            "art": "art/01/10-1.webp"
+          },
+          {
+            "action": "Younis spreads his arms in goal. A banana sticks out of one glove.",
+            "speaker": "Younis",
+            "text": "You must get past the mighty banana!",
+            "art": "art/01/10-2.webp"
+          },
+          {
+            "action": "Adam spots Santiago alone at the far post.",
+            "speaker": "Adam",
+            "text": "You know what? You can keep it.",
+            "art": "art/01/10-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "panels": [
+          {
+            "action": "Adam fakes a shot and slips the ball sideways.",
+            "speaker": "Santiago",
+            "text": "For me?",
+            "art": "art/01/11-1.webp"
+          },
+          {
+            "action": "Santiago taps it in as the timer rings.",
+            "speaker": "Adam",
+            "text": "FOR YOU!",
+            "art": "art/01/11-2.webp"
+          },
+          {
+            "action": "All three pile into a hug. Turbo rolls past with the cup.",
+            "speaker": "Layla",
+            "text": "For somebody else, apparently.",
+            "art": "art/01/11-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "panels": [
+          {
+            "action": "They find Turbo at Mum's picnic blanket.",
+            "speaker": "Mum",
+            "text": "Oh good. My tea is here.",
+            "art": "art/01/12-1.webp"
+          },
+          {
+            "action": "Dad holds up three paper cups.",
+            "speaker": "Dad",
+            "text": "So who gets the trophy?",
+            "art": "art/01/12-2.webp"
+          },
+          {
+            "action": "Adam pours three cups of pretend tea. Turbo gets a bottle cap.",
+            "speaker": "Adam",
+            "text": "We all do. Even the coach with wheels.",
+            "art": "art/01/12-3.webp"
+          }
+        ]
+      }
+    ],
+    "moral": "Pass the ball and give your teammates a chance to shine."
+  },
+  {
+    "id": "pocket-2",
+    "title": "The Great Pizza Penalty",
+    "pages": [
+      {
+        "page": 1,
+        "panels": [
+          {
+            "action": "A pizza box sits on the bench. Adam inhales like a vacuum.",
+            "speaker": "Adam",
+            "text": "I can smell six slices. One has extra cheese.",
+            "art": "art/02/01-1.webp"
+          },
+          {
+            "action": "Mum pops the lid. Six tomato slices stare up.",
+            "speaker": "Mum",
+            "text": "This one's the salad.",
+            "art": "art/02/01-2.webp"
+          },
+          {
+            "action": "Adam collapses in dramatic anime rain under a sunny sky.",
+            "speaker": "Adam",
+            "text": "Tell my boots I loved them.",
+            "art": "art/02/01-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "panels": [
+          {
+            "action": "Mum points to a second box.",
+            "speaker": "Mum",
+            "text": "The pizza is for everyone after the shoot-out.",
+            "art": "art/02/02-1.webp"
+          },
+          {
+            "action": "Layla holds up a homemade golden cardboard spatula.",
+            "speaker": "Layla",
+            "text": "Winner gets to serve!",
+            "art": "art/02/02-2.webp"
+          },
+          {
+            "action": "Adam imagines himself in a chef's hat as tall as a building.",
+            "speaker": "Adam",
+            "text": "At last. A job with real power.",
+            "art": "art/02/02-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "panels": [
+          {
+            "action": "Nico takes his kick. It slips inside the left post.",
+            "speaker": "Nico",
+            "text": "One little tap. That's all.",
+            "art": "art/02/03-1.webp"
+          },
+          {
+            "action": "Adam places his ball and wiggles his eyebrows.",
+            "speaker": "Adam",
+            "text": "I prefer a little more thunder.",
+            "art": "art/02/03-2.webp"
+          },
+          {
+            "action": "His rocket sails over the bar. A pigeon ducks.",
+            "speaker": "Layla",
+            "text": "The pigeon would like less thunder.",
+            "art": "art/02/03-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "panels": [
+          {
+            "action": "Santiago scores. Adam's second shot hits the post.",
+            "speaker": "Adam",
+            "text": "That post moved.",
+            "art": "art/02/04-1.webp"
+          },
+          {
+            "action": "Layla wraps a tape measure around it.",
+            "speaker": "Layla",
+            "text": "How far did you travel today, sir?",
+            "art": "art/02/04-2.webp"
+          },
+          {
+            "action": "Close-up of the silent post wearing a drawn moustache.",
+            "speaker": "Layla",
+            "text": "He wants a lawyer.",
+            "art": "art/02/04-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "panels": [
+          {
+            "action": "Adam sits, arms folded, as Nico scores again.",
+            "speaker": "Adam",
+            "text": "I'm done. Pick someone else.",
+            "art": "art/02/05-1.webp"
+          },
+          {
+            "action": "Dad sits beside him and opens an empty notebook.",
+            "speaker": "Dad",
+            "text": "Good. Help me write my book.",
+            "art": "art/02/05-2.webp"
+          },
+          {
+            "action": "Adam reads the cover.",
+            "speaker": "Adam",
+            "text": "How to Miss a Penalty in Twelve Exciting Ways?",
+            "art": "art/02/05-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "panels": [
+          {
+            "action": "Dad shows a sketch of his boot flying into a tree.",
+            "speaker": "Dad",
+            "text": "Number four. Forgot my laces.",
+            "art": "art/02/06-1.webp"
+          },
+          {
+            "action": "He flips to a drawing of a goalkeeper asleep.",
+            "speaker": "Dad",
+            "text": "Number five. Took so long the keeper had a nap.",
+            "art": "art/02/06-2.webp"
+          },
+          {
+            "action": "Adam giggles despite himself.",
+            "speaker": "Adam",
+            "text": "Did you ever score?",
+            "art": "art/02/06-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "panels": [
+          {
+            "action": "Dad shows one tiny dot inside a huge goal.",
+            "speaker": "Dad",
+            "text": "I did when I picked a corner and slowed down.",
+            "art": "art/02/07-1.webp"
+          },
+          {
+            "action": "Adam checks the score. Nico leads by two with one kick each left.",
+            "speaker": "Adam",
+            "text": "Even if I score, I can't win.",
+            "art": "art/02/07-2.webp"
+          },
+          {
+            "action": "Dad closes the book.",
+            "speaker": "Dad",
+            "text": "True. Want your last kick anyway?",
+            "art": "art/02/07-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "panels": [
+          {
+            "action": "Adam takes the ball. The goal grows giant teeth in his mind.",
+            "speaker": "Goal",
+            "text": "Feed me another football!",
+            "art": "art/02/08-1.webp"
+          },
+          {
+            "action": "He breathes out. The teeth turn back into netting.",
+            "speaker": "Adam",
+            "text": "Bottom right. Nice and easy.",
+            "art": "art/02/08-2.webp"
+          },
+          {
+            "action": "Younis leans right. Adam freezes.",
+            "speaker": "Adam",
+            "text": "That's his right. Where's MY right?",
+            "art": "art/02/08-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "panels": [
+          {
+            "action": "He looks at his right boot. A tiny pizza sticker shines.",
+            "speaker": "Adam",
+            "text": "There you are.",
+            "art": "art/02/09-1.webp"
+          },
+          {
+            "action": "One step. Inside of the foot. The ball slips in low.",
+            "speaker": "Younis",
+            "text": "Ooh! I nearly had that!",
+            "art": "art/02/09-2.webp"
+          },
+          {
+            "action": "Adam leaps so high his imaginary chef's hat falls off.",
+            "speaker": "Adam",
+            "text": "I SCORED ONE!",
+            "art": "art/02/09-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "panels": [
+          {
+            "action": "Nico collects the spatula. Adam looks at his empty hands.",
+            "speaker": "Nico",
+            "text": "Good game?",
+            "art": "art/02/10-1.webp"
+          },
+          {
+            "action": "Adam takes a breath and shakes Nico's hand.",
+            "speaker": "Adam",
+            "text": "Good game. That first kick was brilliant.",
+            "art": "art/02/10-2.webp"
+          },
+          {
+            "action": "Nico offers him the match ball.",
+            "speaker": "Nico",
+            "text": "Show me how you made that pigeon dance.",
+            "art": "art/02/10-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "panels": [
+          {
+            "action": "At the picnic Nico struggles with a long cheese string.",
+            "speaker": "Nico",
+            "text": "A little help, please, chef?",
+            "art": "art/02/11-1.webp"
+          },
+          {
+            "action": "Adam stretches the cheese across two plates.",
+            "speaker": "Adam",
+            "text": "Layla, get the tape measure!",
+            "art": "art/02/11-2.webp"
+          },
+          {
+            "action": "Layla holds it up with grave concern.",
+            "speaker": "Layla",
+            "text": "Longer than the distance that post travelled.",
+            "art": "art/02/11-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "panels": [
+          {
+            "action": "Dad opens his notebook. Adam draws himself smiling beside the score.",
+            "speaker": "Dad",
+            "text": "Is that miss number six?",
+            "art": "art/02/12-1.webp"
+          },
+          {
+            "action": "Adam turns the book over to begin a new cover.",
+            "speaker": "Adam",
+            "text": "New book. How to Lose and Still Have a Great Day.",
+            "art": "art/02/12-2.webp"
+          },
+          {
+            "action": "A pigeon lands on the spatula. Adam signs the book.",
+            "speaker": "Adam",
+            "text": "First copy goes to my biggest fan.",
+            "art": "art/02/12-3.webp"
+          }
+        ]
+      }
+    ],
+    "moral": "Even when you can't win, you can finish with a smile."
+  },
+  {
+    "id": "pocket-3",
+    "title": "The Keeper Who Said Meow",
+    "pages": [
+      {
+        "page": 1,
+        "panels": [
+          {
+            "action": "Younis opens his mouth to call for a cross.",
+            "speaker": "Younis",
+            "text": "MEOW!",
+            "art": "art/03/01-1.webp"
+          },
+          {
+            "action": "Adam turns so fast his curls stand up.",
+            "speaker": "Adam",
+            "text": "Did our keeper just turn into a cat?",
+            "art": "art/03/01-2.webp"
+          },
+          {
+            "action": "A second meow comes from the goal.",
+            "speaker": "Younis",
+            "text": "I really hope that wasn't me.",
+            "art": "art/03/01-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "panels": [
+          {
+            "action": "Behind the net sits Layla with a purple sound board.",
+            "speaker": "Layla",
+            "text": "I'm testing my new stadium buttons!",
+            "art": "art/03/02-1.webp"
+          },
+          {
+            "action": "She presses a button marked with a cheering crowd.",
+            "speaker": "Board",
+            "text": "MOOOOOO!",
+            "art": "art/03/02-2.webp"
+          },
+          {
+            "action": "Nico bows to a row of empty seats.",
+            "speaker": "Nico",
+            "text": "Thank you, cows. You've been amazing.",
+            "art": "art/03/02-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "panels": [
+          {
+            "action": "Dad points to the chalkboard. The Falcons face the Foxes.",
+            "speaker": "Dad",
+            "text": "Practice match. Younis, help your team know when you're coming out.",
+            "art": "art/03/03-1.webp"
+          },
+          {
+            "action": "Younis whispers into his glove.",
+            "speaker": "Younis",
+            "text": "Mine.",
+            "art": "art/03/03-2.webp"
+          },
+          {
+            "action": "Adam holds a water bottle to his ear.",
+            "speaker": "Adam",
+            "text": "Hello? Terrible signal down here.",
+            "art": "art/03/03-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "panels": [
+          {
+            "action": "A looping ball drops between Adam and Younis.",
+            "speaker": "Adam",
+            "text": "You getting it?",
+            "art": "art/03/04-1.webp"
+          },
+          {
+            "action": "Younis nods behind Adam's back. Both step aside.",
+            "speaker": "Younis",
+            "text": "I thought you saw me!",
+            "art": "art/03/04-2.webp"
+          },
+          {
+            "action": "A Fox taps it in. Layla hits the wrong button.",
+            "speaker": "Board",
+            "text": "HAPPY BIRTHDAY!",
+            "art": "art/03/04-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "panels": [
+          {
+            "action": "Younis pulls his shirt up over his face.",
+            "speaker": "Younis",
+            "text": "Everyone looks at me when I shout.",
+            "art": "art/03/05-1.webp"
+          },
+          {
+            "action": "Adam tries hiding inside his own shirt.",
+            "speaker": "Adam",
+            "text": "What if we all wear these?",
+            "art": "art/03/05-2.webp"
+          },
+          {
+            "action": "They walk into each other like two laundry bags.",
+            "speaker": "Nico",
+            "text": "Fantastic. Now we have no heads.",
+            "art": "art/03/05-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "panels": [
+          {
+            "action": "At the break Layla draws a giant mouth on a paper cup.",
+            "speaker": "Layla",
+            "text": "Try talking to just one person. Pick Adam.",
+            "art": "art/03/06-1.webp"
+          },
+          {
+            "action": "Younis points across the pitch.",
+            "speaker": "Younis",
+            "text": "The one picking grass out of his hair?",
+            "art": "art/03/06-2.webp"
+          },
+          {
+            "action": "Adam waves a tuft like a tiny flag.",
+            "speaker": "Adam",
+            "text": "Found a whole garden in here!",
+            "art": "art/03/06-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "panels": [
+          {
+            "action": "Younis tries from three steps away.",
+            "speaker": "Younis",
+            "text": "Adam, left!",
+            "art": "art/03/07-1.webp"
+          },
+          {
+            "action": "Adam takes a big step left, straight into a pile of bibs.",
+            "speaker": "Adam",
+            "text": "Perfect. Again!",
+            "art": "art/03/07-2.webp"
+          },
+          {
+            "action": "From ten steps away Younis calls louder.",
+            "speaker": "Younis",
+            "text": "Adam, right! Your other right!",
+            "art": "art/03/07-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "panels": [
+          {
+            "action": "The match restarts. Santiago wins the ball near the line.",
+            "speaker": "Younis",
+            "text": "Nico, behind you!",
+            "art": "art/03/08-1.webp"
+          },
+          {
+            "action": "Nico turns just in time and passes to Adam.",
+            "speaker": "Nico",
+            "text": "Thanks! Where's Santiago?",
+            "art": "art/03/08-2.webp"
+          },
+          {
+            "action": "Younis cups his gloves around his mouth.",
+            "speaker": "Younis",
+            "text": "Far post! Red boots! Terrible haircut!",
+            "art": "art/03/08-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "panels": [
+          {
+            "action": "Santiago heads for the far post and taps in Adam's pass.",
+            "speaker": "Santiago",
+            "text": "One all!",
+            "art": "art/03/09-1.webp"
+          },
+          {
+            "action": "He smooths his hair in the reflection on Dad's sunglasses.",
+            "speaker": "Santiago",
+            "text": "What's wrong with my hair?",
+            "art": "art/03/09-2.webp"
+          },
+          {
+            "action": "Dad turns sideways. One enormous green leaf sticks out.",
+            "speaker": "Dad",
+            "text": "Your garden's growing too.",
+            "art": "art/03/09-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "panels": [
+          {
+            "action": "Last play. The Foxes send up a high cross.",
+            "speaker": "Adam",
+            "text": "Same ball as before!",
+            "art": "art/03/10-1.webp"
+          },
+          {
+            "action": "Younis steps forward. The whole pitch seems to go quiet.",
+            "speaker": "Younis",
+            "text": "ADAM! KEEPER'S BALL!",
+            "art": "art/03/10-2.webp"
+          },
+          {
+            "action": "Adam moves clear. Younis catches it tight against his chest.",
+            "speaker": "Adam",
+            "text": "I heard that in both ears!",
+            "art": "art/03/10-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "panels": [
+          {
+            "action": "The whistle blows. Layla holds her hands above the board.",
+            "speaker": "Layla",
+            "text": "One big cheer for our keeper!",
+            "art": "art/03/11-1.webp"
+          },
+          {
+            "action": "She presses down. Nothing happens.",
+            "speaker": "Layla",
+            "text": "Oh no. Flat battery.",
+            "art": "art/03/11-2.webp"
+          },
+          {
+            "action": "A tiny meow comes from inside Dad's open kit bag.",
+            "speaker": "Dad",
+            "text": "Then who did that?",
+            "art": "art/03/11-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "panels": [
+          {
+            "action": "A kitten climbs out wearing a sock like a scarf.",
+            "speaker": "Younis",
+            "text": "Was that you at the start?",
+            "art": "art/03/12-1.webp"
+          },
+          {
+            "action": "The kitten pats his glove. Younis gently offers the other one.",
+            "speaker": "Adam",
+            "text": "What's he saying?",
+            "art": "art/03/12-2.webp"
+          },
+          {
+            "action": "The kitten curls up on both gloves.",
+            "speaker": "Younis",
+            "text": "Loud and clear. Keeper's gloves. Mine.",
+            "art": "art/03/12-3.webp"
+          }
+        ]
+      }
+    ],
+    "moral": "Speak up so your teammates know what you mean."
+  },
+  {
+    "id": "pocket-4",
+    "title": "Captain Pockets and the Invisible Goal",
+    "pages": [
+      {
+        "page": 1,
+        "panels": [
+          {
+            "action": "At the family cup final Adam poses with both hands in his pockets.",
+            "speaker": "Layla",
+            "text": "What are you doing?",
+            "art": "art/04/01-1.webp"
+          },
+          {
+            "action": "His imaginary cape flaps above a crowd of millions.",
+            "speaker": "Adam",
+            "text": "Practising my winning photo.",
+            "art": "art/04/01-2.webp"
+          },
+          {
+            "action": "Layla flips her notebook to a blank page.",
+            "speaker": "Layla",
+            "text": "Here's a picture of all the goals you've scored so far.",
+            "art": "art/04/01-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "panels": [
+          {
+            "action": "Dad hands Layla the whistle. Two little goals face each other.",
+            "speaker": "Dad",
+            "text": "First to two. Layla's the ref.",
+            "art": "art/04/02-1.webp"
+          },
+          {
+            "action": "Ahmed lifts a cooler above his head.",
+            "speaker": "Ahmed",
+            "text": "Winning team gets first pick of ice cream!",
+            "art": "art/04/02-2.webp"
+          },
+          {
+            "action": "Adam zooms in on one last mango ice pop.",
+            "speaker": "Adam",
+            "text": "You and I are going places.",
+            "art": "art/04/02-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "panels": [
+          {
+            "action": "Adam and Nico face Santiago and Ahmed. Ahmed wears huge sunglasses.",
+            "speaker": "Ahmed",
+            "text": "Nobody gets past the Wall.",
+            "art": "art/04/03-1.webp"
+          },
+          {
+            "action": "Nico slips the ball between Ahmed's legs. Adam scores.",
+            "speaker": "Nico",
+            "text": "Your wall has a door.",
+            "art": "art/04/03-2.webp"
+          },
+          {
+            "action": "Ahmed peers down through his knees.",
+            "speaker": "Ahmed",
+            "text": "Who left that open?",
+            "art": "art/04/03-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "panels": [
+          {
+            "action": "Santiago blasts the equaliser past Nico.",
+            "speaker": "Santiago",
+            "text": "One each!",
+            "art": "art/04/04-1.webp"
+          },
+          {
+            "action": "Ahmed does a victory dance. His shades drop into the cooler.",
+            "speaker": "Ahmed",
+            "text": "My glasses!",
+            "art": "art/04/04-2.webp"
+          },
+          {
+            "action": "He puts them back on. Both lenses are covered in frost.",
+            "speaker": "Ahmed",
+            "text": "Who turned off Dubai?",
+            "art": "art/04/04-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "panels": [
+          {
+            "action": "Adam breaks away. Layla jogs along the sideline.",
+            "speaker": "Adam",
+            "text": "Time for my photo!",
+            "art": "art/04/05-1.webp"
+          },
+          {
+            "action": "He pokes the ball towards the corner. Ahmed slides across on the grass.",
+            "speaker": "Ahmed",
+            "text": "The Wall is back!",
+            "art": "art/04/05-2.webp"
+          },
+          {
+            "action": "The ball appears behind the goal. The net jumps.",
+            "speaker": "Layla",
+            "text": "Goal! Two to one!",
+            "art": "art/04/05-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "panels": [
+          {
+            "action": "Everyone cheers except Adam. Close-up of a torn loop near the outside post.",
+            "speaker": "Adam",
+            "text": "Wait a second.",
+            "art": "art/04/06-1.webp"
+          },
+          {
+            "action": "Flashback from Adam's angle. The ball passes outside the post and rolls under the side net.",
+            "speaker": "Adam",
+            "text": "Oh.",
+            "art": "art/04/06-2.webp"
+          },
+          {
+            "action": "In his head a tiny mango ice pop appears on his shoulder.",
+            "speaker": "Mango",
+            "text": "She blew the whistle. We could just leave.",
+            "art": "art/04/06-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "panels": [
+          {
+            "action": "A second tiny Adam appears on his other shoulder.",
+            "speaker": "Tiny Adam",
+            "text": "You saw it miss.",
+            "art": "art/04/07-1.webp"
+          },
+          {
+            "action": "The ice pop slowly puts on sunglasses.",
+            "speaker": "Mango",
+            "text": "Did we, though?",
+            "art": "art/04/07-2.webp"
+          },
+          {
+            "action": "Adam looks at Santiago, who is already shaking Nico's hand.",
+            "speaker": "Santiago",
+            "text": "Good game. That was close.",
+            "art": "art/04/07-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "panels": [
+          {
+            "action": "Dad raises his phone. Adam starts his pocket pose.",
+            "speaker": "Dad",
+            "text": "Everyone say cheese!",
+            "art": "art/04/08-1.webp"
+          },
+          {
+            "action": "Adam pulls both hands out and makes a big T.",
+            "speaker": "Adam",
+            "text": "TIME OUT! I missed!",
+            "art": "art/04/08-2.webp"
+          },
+          {
+            "action": "The imaginary ice pop drops to its knees.",
+            "speaker": "Mango",
+            "text": "We had a future!",
+            "art": "art/04/08-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "panels": [
+          {
+            "action": "Adam takes Layla to the post and rolls the ball under the gap.",
+            "speaker": "Adam",
+            "text": "See? It came in from outside.",
+            "art": "art/04/09-1.webp"
+          },
+          {
+            "action": "Layla crouches to see. She blows her whistle twice.",
+            "speaker": "Layla",
+            "text": "No goal. Still one each.",
+            "art": "art/04/09-2.webp"
+          },
+          {
+            "action": "Ahmed squints at a palm tree.",
+            "speaker": "Ahmed",
+            "text": "Thanks for telling us, Adam.",
+            "art": "art/04/09-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "panels": [
+          {
+            "action": "Dad clips the loose net down. Ahmed finally wipes his glasses.",
+            "speaker": "Ahmed",
+            "text": "Why was I talking to a tree?",
+            "art": "art/04/10-1.webp"
+          },
+          {
+            "action": "Santiago takes the restart. Nico blocks his first shot.",
+            "speaker": "Nico",
+            "text": "I've got it!",
+            "art": "art/04/10-2.webp"
+          },
+          {
+            "action": "The ball bounces back. Santiago taps in the winner.",
+            "speaker": "Santiago",
+            "text": "Now can we say cheese?",
+            "art": "art/04/10-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "panels": [
+          {
+            "action": "Santiago picks mango. Adam looks down at the ice in the cooler.",
+            "speaker": "Adam",
+            "text": "Goodbye, old friend.",
+            "art": "art/04/11-1.webp"
+          },
+          {
+            "action": "Ahmed hands Adam a lemon ice pop.",
+            "speaker": "Ahmed",
+            "text": "Bit sour?",
+            "art": "art/04/11-2.webp"
+          },
+          {
+            "action": "Adam takes a bite. His whole face shrinks into a dot.",
+            "speaker": "Adam",
+            "text": "I can taste this with my ears.",
+            "art": "art/04/11-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "panels": [
+          {
+            "action": "Later, Dad shows Adam the photo. Everyone is frozen mid-gasp at his time-out.",
+            "speaker": "Dad",
+            "text": "Want me to delete this one?",
+            "art": "art/04/12-1.webp"
+          },
+          {
+            "action": "Adam zooms in. Ahmed is shaking hands with a palm leaf.",
+            "speaker": "Adam",
+            "text": "Are you kidding? Print two!",
+            "art": "art/04/12-2.webp"
+          },
+          {
+            "action": "He pins one beside his bed. The other hangs on the tree.",
+            "speaker": "Adam",
+            "text": "One for the Wall's new best friend.",
+            "art": "art/04/12-3.webp"
+          }
+        ]
+      }
+    ],
+    "moral": "Tell the truth, even when it costs you the win."
+  },
+  {
+    "id": "pocket-5",
+    "title": "The Curse of the Left Boot",
+    "pages": [
+      {
+        "page": 1,
+        "panels": [
+          {
+            "action": "At Saturday training Dad sets up a tiny cone gate.",
+            "speaker": "Dad",
+            "text": "Today we'll use our other foot.",
+            "art": "art/05/01-1.webp"
+          },
+          {
+            "action": "Adam lifts his left boot. A cobweb glitters between the laces in his imagination.",
+            "speaker": "Adam",
+            "text": "This one?",
+            "art": "art/05/01-2.webp"
+          },
+          {
+            "action": "A tiny imaginary spider pokes out in pyjamas.",
+            "speaker": "Spider",
+            "text": "Keep it down. Some of us live here.",
+            "art": "art/05/01-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 2,
+        "panels": [
+          {
+            "action": "Adam taps with his left. The ball misses the gate by metres.",
+            "speaker": "Adam",
+            "text": "My boot is cursed.",
+            "art": "art/05/02-1.webp"
+          },
+          {
+            "action": "He turns his back. Layla speaks into a rolled-up notebook.",
+            "speaker": "Boot",
+            "text": "Ooooooo. Buy me a pizza.",
+            "art": "art/05/02-2.webp"
+          },
+          {
+            "action": "Adam whips round.",
+            "speaker": "Adam",
+            "text": "How does it know my order?",
+            "art": "art/05/02-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 3,
+        "panels": [
+          {
+            "action": "Dad announces a family skills show for Friday evening.",
+            "speaker": "Dad",
+            "text": "Pick a trick to show us.",
+            "art": "art/05/03-1.webp"
+          },
+          {
+            "action": "Nico juggles twice. Santiago dribbles a figure eight.",
+            "speaker": "Adam",
+            "text": "I'll hit that tiny gate with my left foot.",
+            "art": "art/05/03-2.webp"
+          },
+          {
+            "action": "Layla draws a ticket showing the spider in a front-row seat.",
+            "speaker": "Layla",
+            "text": "Your tenant wants to watch.",
+            "art": "art/05/03-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 4,
+        "panels": [
+          {
+            "action": "On Sunday Adam tapes a paper lightning bolt to his boot.",
+            "speaker": "Adam",
+            "text": "Speed upgrade!",
+            "art": "art/05/04-1.webp"
+          },
+          {
+            "action": "The paper flies through the gate. The ball goes sideways.",
+            "speaker": "Layla",
+            "text": "One point to the paper.",
+            "art": "art/05/04-2.webp"
+          },
+          {
+            "action": "Adam peels off the tape. A sock thread follows it.",
+            "speaker": "Adam",
+            "text": "I think I just pulled out the engine.",
+            "art": "art/05/04-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 5,
+        "panels": [
+          {
+            "action": "On Monday Mum brings a small crocheted spider to the pitch.",
+            "speaker": "Mum",
+            "text": "Layla said you needed a coach.",
+            "art": "art/05/05-1.webp"
+          },
+          {
+            "action": "Adam places it on the bench. Its eight woolly legs stick straight out.",
+            "speaker": "Adam",
+            "text": "How many left feet have you got?",
+            "art": "art/05/05-2.webp"
+          },
+          {
+            "action": "Layla counts twice.",
+            "speaker": "Layla",
+            "text": "Four. He's very qualified.",
+            "art": "art/05/05-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 6,
+        "panels": [
+          {
+            "action": "Dad moves the cones wider and rolls the ball closer.",
+            "speaker": "Dad",
+            "text": "Start here. Put your other foot beside the ball.",
+            "art": "art/05/06-1.webp"
+          },
+          {
+            "action": "Adam plants his right foot pointing at the gate.",
+            "speaker": "Adam",
+            "text": "Like an arrow?",
+            "art": "art/05/06-2.webp"
+          },
+          {
+            "action": "He taps with the inside of his left boot. It rolls through.",
+            "speaker": "Adam",
+            "text": "Coach! Did you see that?",
+            "art": "art/05/06-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 7,
+        "panels": [
+          {
+            "action": "On Tuesday he makes five little chalk circles.",
+            "speaker": "Adam",
+            "text": "Five tries before dinner.",
+            "art": "art/05/07-1.webp"
+          },
+          {
+            "action": "He colours in two. Three stay empty.",
+            "speaker": "Adam",
+            "text": "Two out of five. That's not many.",
+            "art": "art/05/07-2.webp"
+          },
+          {
+            "action": "Layla draws the spider holding two enormous flags.",
+            "speaker": "Layla",
+            "text": "Try telling him that.",
+            "art": "art/05/07-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 8,
+        "panels": [
+          {
+            "action": "On Wednesday he narrows the gate. His first four shots miss.",
+            "speaker": "Adam",
+            "text": "I was better yesterday!",
+            "art": "art/05/08-1.webp"
+          },
+          {
+            "action": "He nearly boots the fifth ball away. Then he notices his right toes pointing at a bin.",
+            "speaker": "Adam",
+            "text": "Oh. Hello again, bin.",
+            "art": "art/05/08-2.webp"
+          },
+          {
+            "action": "He turns his toes. The fifth rolls through.",
+            "speaker": "Adam",
+            "text": "Sorry. No dinner for you today.",
+            "art": "art/05/08-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 9,
+        "panels": [
+          {
+            "action": "On Thursday Nico rolls him a moving ball.",
+            "speaker": "Nico",
+            "text": "Ready for a harder one?",
+            "art": "art/05/09-1.webp"
+          },
+          {
+            "action": "Adam swings too soon and kicks the air. His hair lifts in the breeze.",
+            "speaker": "Adam",
+            "text": "I just scored in another country.",
+            "art": "art/05/09-2.webp"
+          },
+          {
+            "action": "Nico slows the pass. Adam waits, then taps it cleanly.",
+            "speaker": "Adam",
+            "text": "Again! Exactly like that!",
+            "art": "art/05/09-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 10,
+        "panels": [
+          {
+            "action": "Friday night. Fairy lights glow. The little gate looks as thin as a straw.",
+            "speaker": "Layla",
+            "text": "Presenting Adam and his once-haunted boot!",
+            "art": "art/05/10-1.webp"
+          },
+          {
+            "action": "The first ball clips a cone. Adam hears a small gasp.",
+            "speaker": "Adam",
+            "text": "Was that you, Mum?",
+            "art": "art/05/10-2.webp"
+          },
+          {
+            "action": "Mum holds up the spider. Two woolly legs cover its eyes.",
+            "speaker": "Mum",
+            "text": "No. Him.",
+            "art": "art/05/10-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 11,
+        "panels": [
+          {
+            "action": "Adam sets the cone back. Nico rolls the second ball.",
+            "speaker": "Adam",
+            "text": "Foot beside it. Wait. Now.",
+            "art": "art/05/11-1.webp"
+          },
+          {
+            "action": "A low view follows the ball neatly through both cones.",
+            "speaker": "Layla",
+            "text": "IT'S THROUGH!",
+            "art": "art/05/11-2.webp"
+          },
+          {
+            "action": "Adam sprints to the bench and hugs the spider.",
+            "speaker": "Adam",
+            "text": "We did it! All ten feet of us!",
+            "art": "art/05/11-3.webp"
+          }
+        ]
+      },
+      {
+        "page": 12,
+        "panels": [
+          {
+            "action": "At home Adam carefully parks his boots by the door.",
+            "speaker": "Adam",
+            "text": "Same time tomorrow, Coach?",
+            "art": "art/05/12-1.webp"
+          },
+          {
+            "action": "A tiny voice rises from his right boot.",
+            "speaker": "Boot",
+            "text": "Ooooooo. What about me?",
+            "art": "art/05/12-2.webp"
+          },
+          {
+            "action": "Adam looks behind the door. Layla sits there with two more woolly spiders.",
+            "speaker": "Layla",
+            "text": "Bad news. They've started a family.",
+            "art": "art/05/12-3.webp"
+          }
+        ]
+      }
+    ],
+    "moral": "A little practice each day can make a hard skill easier."
+  }
+]
