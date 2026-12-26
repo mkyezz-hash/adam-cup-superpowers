@@ -290,3 +290,5 @@ body:has(#apause:not([hidden])) #pop,body:has(#amoves:not([hidden])) #pop{displa
 #intro.land{background:none}#intro.land #film{opacity:0;transition:opacity .45s linear}#intro.land #skip{display:none}#intro.land h1{transform-origin:0 0;transition:transform .85s cubic-bezier(.5,0,.2,1) .3s,letter-spacing .85s .3s,-webkit-text-stroke-width .85s .3s}
 #title.land>*{visibility:hidden}#title.pop .row,#title.pop #arenago{animation:popin .42s cubic-bezier(.2,1.5,.4,1) backwards}#title.pop #arenago{animation-delay:.12s}#title.pop .row~.row{animation-delay:.24s}
 @keyframes popin{from{opacity:0;transform:translateY(26px) scale(.92)}}@media(prefers-reduced-motion:reduce){#title.pop .row,#title.pop #arenago{animation:none}}
+/* 2.9.0: the name is one word on one line, ADAM in white and VOLT in lime */
+#title h1 em,#intro h1 em{display:inline;font-size:1em;letter-spacing:inherit;margin-inline-start:.07em}.ar #title h1 em,.ar #intro h1 em{margin:0 .28em 0 0}#title h1,#intro h1{white-space:nowrap}

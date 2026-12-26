@@ -52,7 +52,7 @@ function makeWorld(root){
  stand(-17.4,GOAL+9,17.4,GOAL+9,1.1,6.6,0,9);stand(-27.5,GOAL+19,27.5,GOAL+19,8.4,14.5,0,9);stand(-17.4,-12,17.4,-12,1.1,8,0,-10);
  // light bands and boards
  const c=canvasOf(2048,64),g=c.getContext('2d');g.fillStyle='#071233';g.fillRect(0,0,2048,64);g.font='italic 900 44px Arial Black, Arial, sans-serif';g.textBaseline='middle';
- const words=["GALAXY CUP","★","ADAM 10","▶▶▶","GALAXY CUP","★","SUPERPOWERS","▶▶▶"],bands=[],band_=()=>{g.fillStyle='#071233';g.fillRect(0,0,2048,64);const l=words.map(s=>{g.font='italic 900 44px Arial Black, Arial, sans-serif';s=ink_(g,s);return[s,g.font,g.direction,g.measureText(s).width]}),bw=l.reduce((a,q)=>a+q[3],0);let bx=20;
+ const words=["GALAXY CUP","★","ADAM 10","▶▶▶","GALAXY CUP","★","ADAMVOLT","▶▶▶"],bands=[],band_=()=>{g.fillStyle='#071233';g.fillRect(0,0,2048,64);const l=words.map(s=>{g.font='italic 900 44px Arial Black, Arial, sans-serif';s=ink_(g,s);return[s,g.font,g.direction,g.measureText(s).width]}),bw=l.reduce((a,q)=>a+q[3],0);let bx=20;
  l.forEach(([s,f,d,w],i)=>{g.font=f;g.direction=d;g.textAlign='left';g.fillStyle=i%2?'#baff37':'#4fd8ff';g.fillText(s,bx,34);bx+=w+(2048-bw)/8});bands.forEach(t=>t.needsUpdate=true)};band_();repaint.push(band_);
  const bt=texOf(c);bt.wrapS=THREE.RepeatWrapping;const board=(w)=>{const t=bt.clone();bands.push(t);t.needsUpdate=true;t.repeat.x=w/26;return new THREE.MeshBasicMaterial({map:t,side:THREE.DoubleSide})};
  for(const s of[-1,1]){const m=add(new THREE.PlaneGeometry(105,1.15),board(105),s*17.2,.58,38,-2);m.rotation.y=-s*Math.PI/2}
